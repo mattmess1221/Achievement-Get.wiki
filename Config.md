@@ -1,4 +1,4 @@
-The config is what is used to define the achievements. They are loaded every time the world is loaded and sent to the client every time it connects. It is a json array of objects with the objects having the following properties:
+The config is what is used to define the achievements. It is located at `.minecraft/config/achievements.json`. They are loaded every time the world is loaded and sent to the client every time it connects. It is a json array of objects with the objects having the following properties:
 
 Name | Type | Description | Default
 ---- | ---- | ----------- | -------
