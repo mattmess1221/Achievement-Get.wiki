@@ -5,9 +5,9 @@ Name | Type | Description | Default
 id | String | The unique id of this achievement.
 name | String | The name of this achievement.
 desc | String | The description of this achievement. Is displayed in the hover tooltips.
-parent | String | The id of the parent. These two achievements will connect to each other in the achievement page.
-color | String | The color that this achievement should be colored. Should match according to the technical name on the [wiki](http://minecraft.gamepedia.com/Formatting_codes#Color_codes) | gray
-special | Boolean | Whether to make this achievement special (has spikes) | false
+parent | String | The id of the parent. These two achievements will connect to each other in the achievement page. Optional
+color | String | The color that this achievement should be colored. Should match according to the technical name on the [wiki](http://minecraft.gamepedia.com/Formatting_codes#Color_codes). Optional | gray
+special | Boolean | Whether to make this achievement special (has spikes). Optional | false
 stat | String | The stat id that this achievement should test on.
 count | Integer | The value the stat should be at for this achievement to be awarded.
 xPos | Integer | The X position of this achievement on the achievement page.
