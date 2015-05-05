@@ -5,6 +5,7 @@ Name | Type | Description | Default
 id | String | The unique id of this achievement.
 name | String | The name of this achievement.
 desc | String | The description of this achievement. Is displayed in the hover tooltips.
+item | String | What item or block is displayed. If no namespace is given, defaults to minecraft. | minecraft:apple
 parent | String | The id of the parent. These two achievements will connect to each other in the achievement page. Optional
 color | String | The color that this achievement should be colored. Should match according to the technical name on the [wiki](http://minecraft.gamepedia.com/Formatting_codes#Color_codes). Optional | gray
 special | Boolean | Whether to make this achievement special (has spikes). Optional | false
